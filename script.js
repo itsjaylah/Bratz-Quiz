@@ -47,11 +47,7 @@ function checkAnswers(){
     score++;
   }
 
-results.innerHTML = "<h2>your bratz quiz results</h2>"+ " "
-"<img src=">"
- + "<h4>you scored" + " " + score + " " 
- +"out of 7 </h4>" + 
- "<button id='tryAgainButton'>Try Again</button";
+results.innerHTML = "<h2>your bratz quiz results</h2>" + "<h4>you scored" + " " + score + " " +"out of 7 </h4>" + "<button id='tryAgainButton'>Try Again</button";
   
   if (score === 7){
     results.innerHTML+= "<p> You're a true bratz expert!</p>";
