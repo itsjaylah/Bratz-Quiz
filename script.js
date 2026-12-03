@@ -32,22 +32,26 @@ function checkAnswers(){
   }
 
   let ans5 = document.getElementById("bratzColor").value;
-  if(ans5 === "#008000"){
+  if(ans5 >= "#8db600" ){
     score++;
   }
 
   let ans6 = document.getElementById("writtenAnswer").value.trim();
 
-  if(ans6.toLowerCase() === "yasmin"){
+  if(ans6 === "sasha"){
     score++;
   }
 
   let ans7 = document.getElementById("mathAnswer").value.trim();
-  if(Number(ans7) === 20){
+  if(Number(ans7) === 15){
     score++;
   }
 
-results.innerHTML = "<h2>your bratz quiz results</h2>" + "<h4>you scored" + " " + score + " " +"out of 7 </h4>" + "<button id='tryAgainButton'>Try Again</button";
+results.innerHTML = "<h2>your bratz quiz results</h2>"+ " "
+"<img src=">"
+ + "<h4>you scored" + " " + score + " " 
+ +"out of 7 </h4>" + 
+ "<button id='tryAgainButton'>Try Again</button";
   
   if (score === 7){
     results.innerHTML+= "<p> You're a true bratz expert!</p>";
