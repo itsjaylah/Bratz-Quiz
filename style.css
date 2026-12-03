@@ -84,6 +84,17 @@ h1 {
   margin-bottom: 18px;
 }
 
+#displayMessages img {
+  display: block;
+  max-width: 260px;
+  width: 100%;
+  height: auto;
+  margin: 0 auto 24px auto;
+  border-radius: 20px;
+  border: 3px solid #f4b6d8;
+  box-shadow: 0 8px 20px rgba(136, 98, 187, 0.2);
+}
+
 /* Question Headings */
 h4 {
   color: #7a4eb3;
