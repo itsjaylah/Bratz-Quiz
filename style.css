@@ -76,6 +76,16 @@ h1 {
   animation: moveUpDown 3s ease-in-out infinite;
 }
 
+/* Dashed line under the score heading in JS results */
+#displayMessages h4 {
+  color: #7a4eb3;
+  font-size: 20px;
+  margin-top: 14px;
+  margin-bottom: 22px;
+  padding-bottom: 12px;
+  border-bottom: 2px dashed #e2d1fa;
+}
+
 /* Intro Subtitle */
 #displayMessages > p {
   color: #7d5ea8;
@@ -84,7 +94,21 @@ h1 {
   margin-bottom: 18px;
 }
 
-#displayMessages img {
+/* Logo without a box */
+#displayMessages img.logo {
+  display: block;
+  max-width: 200px;
+  width: 100%;
+  height: auto;
+  margin: 0 auto 16px auto;
+  border: none;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+/* Main image keeps its frame and shadow */
+#displayMessages img.mainFour {
   display: block;
   max-width: 260px;
   width: 100%;
